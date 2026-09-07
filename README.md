@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/51191280?v=4" width="128" alt="USBashka">
 
 # USBashka
 
