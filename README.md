@@ -23,7 +23,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🔥 Mojot Engine</h3>
+<h3><a href="https://github.com/Mojot-Engine">🔥 Mojot Engine</a></h3>
 <p>Экосистема для разработки игр и нативных приложений на <b>Mojo</b>. <b>Mojot Zēro</b> — минималистичная прелюдия к Engine, ориентированная на системные UI-фреймворки.</p>
 <p><code>Mojo</code> <code>Native UI</code> <code>Game Dev</code></p>
 <p><a href="https://www.reddit.com/r/Mojot/">Reddit</a> · <a href="https://vk.ru/mojot">VK</a></p>
@@ -42,7 +42,7 @@
 <p><a href="https://github.com/Intooks/ueb-spec">.ueb spec</a> · <a href="https://github.com/Intooks/BookMaker">BookMaker</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>🌳 GenealoGo</h3>
+<h3><a href="https://github.com/GenealoGo">🌳 GenealoGo</a></h3>
 <p>Приложение для работы с генеалогией и семейными связями: родословные, люди и история семьи в удобном цифровом виде.</p>
 <p><code>Genealogy</code> <code>Family Tree</code> <code>App</code></p>
 </td>
