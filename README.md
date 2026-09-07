@@ -31,20 +31,20 @@
 <td width="50%" valign="top">
 <h3><a href="https://github.com/UNikki-Foundation">📓 UNikki</a></h3>
 <p>Универсальный дневник и архив для записей любого вида: заметок, задач, снов, идей, оценок контента и многого другого. Записи организуются по книгам, категориям и тегам; предусмотрены шаблоны и ИИ-помощник <b>Юни</b>.</p>
-<p><code>Android</code> <code>Web</code> <code>FastAPI</code> <code>Tauri</code></p>
+<p><code>Android</code> <code>Web</code> <code>Mojot Zēro</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Intooks">📚 Intooks</a></h3>
 <p>Инструменты и открытые форматы для электронной и интерактивной литературы. Формат <code>.ueb</code> задуман для обычных книг, сторигеймов, чат-игр и визуальных новелл; <b>BookMaker</b> — приложение для написания книг.</p>
-<p><code>Electronic Books</code> <code>Open Format</code> <code>Interactive Fiction</code></p>
+<p><code>Electronic Books</code> <code>Open Format</code> <code>Interactive Fiction</code> <code>Mojot Zēro</code><</p>
 <p><a href="https://github.com/Intooks/ueb-spec">.ueb spec</a> · <a href="https://github.com/Intooks/BookMaker">BookMaker</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/GenealoGo">🌳 GenealoGo</a></h3>
 <p>Приложение для работы с генеалогией и семейными связями: родословные, люди и история семьи в удобном цифровом виде.</p>
-<p><code>Genealogy</code> <code>Family Tree</code> <code>App</code></p>
+<p><code>Genealogy</code> <code>Family Tree</code> <code>App</code> <code>Mojot Zēro</code><</p>
 </td>
 </tr>
 </table>
