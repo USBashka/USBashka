@@ -23,28 +23,28 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Mojot-Engine">🔥 Mojot Engine</a></h3>
-<p>Экосистема для разработки игр и нативных приложений на <b>Mojo</b>. <b>Mojot Zēro</b> — минималистичная прелюдия к Engine, ориентированная на системные UI-фреймворки.</p>
-<p><code>Mojo</code> <code>Native UI</code> <code>Game Dev</code></p>
-<p><a href="https://www.reddit.com/r/Mojot/">Reddit</a> · <a href="https://vk.ru/mojot">VK</a></p>
+<h3><a href="https://github.com/KUZNEC-ENGINE">⚒️ KUZNEC</a></h3>
+<p>Универсальный движок на <b>Kova</b> и <b>SDL3</b>. Хочу, чтобы в нём можно было задавать законы мира своими словами.</p>
+<p><code>Kova</code> <code>SDL3</code> <code>KON</code></p>
+<p><a href="https://kuznec-engine.github.io/">Сайт</a> · <a href="https://github.com/KUZNEC-ENGINE/KON">Формат сцен KON</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/UNikki-Foundation">📓 UNikki</a></h3>
 <p>Универсальный дневник и архив для записей любого вида: заметок, задач, снов, идей, оценок контента и многого другого. Записи организуются по книгам, категориям и тегам; предусмотрены шаблоны и ИИ-помощник <b>Юни</b>.</p>
-<p><code>Android</code> <code>Web</code> <code>Mojot Zēro</code></p>
+<p><code>Android</code> <code>Web</code> <code>KUZNEC</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Intooks">📚 Intooks</a></h3>
 <p>Инструменты и открытые форматы для электронной и интерактивной литературы. Формат <code>.ueb</code> задуман для обычных книг, сторигеймов, чат-игр и визуальных новелл; <b>BookMaker</b> — приложение для написания книг.</p>
-<p><code>Electronic Books</code> <code>Open Format</code> <code>Interactive Fiction</code> <code>Mojot Zēro</code></p>
+<p><code>Electronic Books</code> <code>Open Format</code> <code>Interactive Fiction</code> <code>KUZNEC</code></p>
 <p><a href="https://github.com/Intooks/ueb-spec">.ueb spec</a> · <a href="https://github.com/Intooks/BookMaker">BookMaker</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/GenealoGo">🌳 GenealoGo</a></h3>
 <p>Приложение для работы с генеалогией и семейными связями: родословные, люди и история семьи в удобном цифровом виде.</p>
-<p><code>Genealogy</code> <code>Family Tree</code> <code>App</code> <code>Mojot Zēro</code></p>
+<p><code>Genealogy</code> <code>Family Tree</code> <code>App</code> <code>KUZNEC</code></p>
 </td>
 </tr>
 </table>
