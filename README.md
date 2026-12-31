@@ -52,7 +52,7 @@
 ## 🧰 Технологии
 
 <p align="center">
-<img alt="Mojo" src="https://img.shields.io/badge/Mojo-FF4C1E?style=flat-square">
+<img alt="Kova" src="https://img.shields.io/badge/Kova-E8452C?style=flat-square">
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
 <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
 <img alt="Godot" src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white">
